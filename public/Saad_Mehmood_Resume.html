@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saad Mehmood - Resume</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            background: white;
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin: 0 0 5px 0;
+            color: #111;
+        }
+        
+        .contact-info {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+        }
+        
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        h2 {
+            font-size: 20px;
+            text-transform: uppercase;
+            color: #111;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .section-content {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-weight: 600;
+            font-size: 16px;
+            color: #111;
+        }
+
+        .item-subtitle {
+            font-weight: 500;
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        .item-date {
+            font-size: 14px;
+            color: #666;
+        }
+
+        ul {
+            margin: 0 0 15px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 10px;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .skill-category {
+            font-weight: 600;
+            color: #333;
+        }
+
+        p {
+            font-size: 14px;
+            margin: 0 0 15px 0;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: #111;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print download-btn" onclick="window.print()">Download as PDF</button>
+
+    <header>
+        <h1>Saad Mehmood</h1>
+        <div class="contact-info">
+            Lahore, Pakistan • saad.mehmood@email.com • <a href="https://github.com/saad-mehmood">github.com/saad-mehmood</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Objective</h2>
+        <p>A driven and highly technical 4th-semester BSCS student with a proven track record of developing production-level full-stack web applications, algorithmic trading bots, and Web3 analytics tools. Seeking to leverage my deep understanding of modern frameworks and software architecture to solve complex engineering challenges and contribute to innovative tech teams.</p>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="section-content">
+            <div class="skills-grid">
+                <div class="skill-category">Languages:</div>
+                <div>Python, JavaScript, TypeScript, C++, HTML/CSS, SQL</div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">Frameworks:</div>
+                <div>Next.js, React, Node.js, Express, Tailwind CSS</div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">Technologies:</div>
+                <div>Blockchain/Web3, Algorithmic Trading (APIs), RESTful APIs, Git, Figma</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Lahore Garrison University</div>
+                <div class="item-date">2024 — Present</div>
+            </div>
+            <div class="item-subtitle">Bachelor of Science in Computer Science (4th Semester)</div>
+            <ul>
+                <li>Core Coursework: Data Structures, Algorithms, Object-Oriented Programming, Web Technologies.</li>
+            </ul>
+        </div>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Higher Secondary Education (ICS)</div>
+                <div class="item-date">2022 — 2024</div>
+            </div>
+            <div class="item-subtitle">Intermediate in Computer Science</div>
+            <ul>
+                <li>Focused on Mathematics, Physics, and Advanced Computer Science principles.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Independent Full-Stack & Web3 Developer</div>
+                <div class="item-date">2023 — Present</div>
+            </div>
+            <div class="item-subtitle">Freelance / Self-Directed</div>
+            <ul>
+                <li>Architected and deployed diverse, production-ready applications utilizing modern JavaScript frameworks (Next.js, React).</li>
+                <li>Developed complex e-commerce platforms featuring secure payment gateways and inventory management.</li>
+                <li>Engineered scalable utility tools and high-performance blogging engines with integrated CMS solutions.</li>
+            </ul>
+        </div>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Algorithmic Trading & Blockchain Solutions</div>
+                <div class="item-date">2024 — Present</div>
+            </div>
+            <div class="item-subtitle">Personal Initiatives</div>
+            <ul>
+                <li>Engineered an automated Gold (XAU) trading bot in Python using technical indicators and market APIs to autonomously execute trades.</li>
+                <li>Built real-time crypto analytics platforms, handling live WebSocket data to detect large-volume "whale" institutional orders.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects & Certifications</h2>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Automated Gold Trading Bot</div>
+            </div>
+            <ul>
+                <li>Algorithmic trading script built in Python that autonomously executes trades for Gold (XAU) based on predefined technical market analysis.</li>
+            </ul>
+        </div>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Crypto Whale Detector & Dashboard</div>
+            </div>
+            <ul>
+                <li>Specialized crypto analytics tool featuring a live portfolio tracker, major pair prices, news integration, and real-time tracking of blockchain "whale" transactions.</li>
+            </ul>
+        </div>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Premier Time Pieces (E-Commerce)</div>
+            </div>
+            <ul>
+                <li>A premium full-stack platform built for a luxury watch store, complete with shopping cart logic and checkout integration.</li>
+            </ul>
+        </div>
+        <div class="section-content">
+            <div class="item-header">
+                <div class="item-title">Instasnap Pro & DailyInstruct</div>
+            </div>
+            <ul>
+                <li><strong>Instasnap Pro:</strong> Media utility application for reliable Instagram video downloads via API parsing.</li>
+                <li><strong>DailyInstruct:</strong> Dynamic blogging website delivering daily guides with optimized SEO and content management.</li>
+            </ul>
+        </div>
+    </section>
+
+    <script>
+        // Auto-print prompt when opened directly via download link
+        if(window.location.search.includes('print=true')) {
+            setTimeout(() => window.print(), 500);
+        }
+    </script>
+</body>
+</html>
