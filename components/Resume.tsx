@@ -11,7 +11,7 @@ const education = [
   },
   {
     year: '2022 — 2024',
-    title: 'Higher Secondary Education (ICS)',
+    title: 'Higher Secondary Education (FSC)',
     place: 'College / High School',
     detail: 'Completed intermediate education with a primary focus on Mathematics, Physics, and Computer Science.',
   },

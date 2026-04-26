@@ -3,9 +3,9 @@ import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
 const socials = [
-  { label: 'GitHub', handle: '@saad-mehmood', href: 'https://github.com' },
+  { label: 'GitHub', handle: '@codemarkup', href: 'https://github.com/codemarkup' },
   { label: 'LinkedIn', handle: 'Saad Mehmood', href: 'https://linkedin.com' },
-  { label: 'Email', handle: 'saad.mehmood@email.com', href: 'mailto:saad.mehmood@email.com' },
+  { label: 'Email', handle: 'saadmehmood7741@gmail.com', href: 'mailto:saadmehmood7741@gmail.com' },
 ]
 
 export default function Contact() {
@@ -59,7 +59,7 @@ export default function Contact() {
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="mailto:saad.mehmood@email.com"
+              href="mailto:saadmehmood7741@gmail.com"
               className="inline-flex items-center gap-4 font-mono text-sm px-10 py-5 bg-[#c8f55a] text-[#080808] font-medium hover:bg-[#e8e3db] transition-colors duration-300 tracking-wide group"
             >
               Send Message
