@@ -7,13 +7,13 @@ const education = [
     year: '2024 — Present',
     title: 'Bachelor of Science in Computer Science',
     place: 'Lahore Garrison University',
-    detail: 'Currently in 4th Semester. Core coursework includes Data Structures, Algorithms, Object-Oriented Programming, and Web Development.',
+    detail: 'Currently in 4th Semester. Core coursework includes Data Structures, Algorithms, Advanced Database Management Systems and Web Development.',
   },
   {
     year: '2022 — 2024',
     title: 'Higher Secondary Education (FSC)',
     place: 'College / High School',
-    detail: 'Completed intermediate education with a primary focus on Mathematics, Physics, and Computer Science.',
+    detail: 'Completed intermediate education with a primary focus on Mathematics and Physics.',
   },
 ]
 

@@ -9,7 +9,7 @@ const projects = [
     description: 'Developed an algorithmic trading bot in Python that autonomously executes trades for Gold (XAU) based on predefined technical indicators and market analysis.',
     tags: ['Python', 'Algorithmic Trading', 'API'],
     link: '#',
-    status: 'Live',
+    status: 'Completed',
   },
   {
     number: '02',
@@ -17,7 +17,7 @@ const projects = [
     description: 'Built a specialized crypto analysis tool designed to detect and track large-volume "whale" transactions and institutional orders across blockchain networks in real-time.',
     tags: ['Blockchain', 'Web3', 'Data Analysis'],
     link: '#',
-    status: 'Live',
+    status: 'Completed',
   },
   {
     number: '03',
@@ -41,15 +41,15 @@ const projects = [
     description: 'A fast and reliable media utility application that allows users to seamlessly download Instagram videos and content via URL parsing.',
     tags: ['Web Utility', 'Media Processing', 'API'],
     link: '#',
-    status: 'Live',
+    status: 'Completed',
   },
   {
     number: '06',
     title: 'DailyInstruct',
     description: 'A dynamic blogging website built to deliver daily guides, instructions, and articles with an integrated CMS for content management and SEO optimization.',
     tags: ['Blog', 'CMS', 'SEO'],
-    link: '#',
-    status: 'Completed',
+    link: 'https://dailyinstruct.com',
+    status: 'Live',
   },
 ]
 
